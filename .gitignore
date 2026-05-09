@@ -221,3 +221,5 @@ __marimo__/
 cookies.json
 *.cookies
 cookies.txt
+uv.lock
+.python-version
